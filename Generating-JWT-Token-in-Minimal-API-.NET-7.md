@@ -16,7 +16,7 @@ Then uncheck the "Use Controller" checkbox to switch for Minimal API and OpenAPI
 
  
 
-Then build the EntityFramework ([next page](onenote:#EntityFramework&section-id={6398825b-f835-4541-8c87-f33a2c77291b}&page-id={a5b59129-f122-41b8-94b9-6faa0ab6d77b}&end)) 
+Then build the EntityFramework [Building Database using EntityFramework](https://github.com/mhmd2015/JWTTokenMinimalApi/wiki/Generating-JWT-Token-in-Minimal-API-.NET-7)
 
 
 
