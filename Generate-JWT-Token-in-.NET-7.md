@@ -107,12 +107,12 @@ Just run the app and will see a new API method has been listed:
 
 Just need the email and password to fill then post it to the /Login API 
 
-![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-502.png]]
+![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-504.png]]
  
 
 In the response body it will be a beautiful string that represent to token 
 
-![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-502.png]]
+![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-505.png]]
  
 
 In the next article I will use this token in Blazor application to authenticate a user there. 
