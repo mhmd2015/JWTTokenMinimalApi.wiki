@@ -35,7 +35,7 @@ And add the DbUsersContext to the Services collection of DependencyInjection
 
 And before app.run() method, add the functions of the API 
 
- ![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-5.png]] 
+![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-5.png]] 
 
 
  
@@ -52,6 +52,7 @@ Or the best option is adding the async/await style to this function:
 
 One more function and the testing will be easy and clear, by creating the Add function: 
 So after the GetUsers, Add the AddUser 
+
 ![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-8.png]] 
  
 
@@ -63,16 +64,19 @@ Now its time to test, just run the app:
 And let's add a user: 
 
 Click on "Post" to add the user: 
+
 ![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-10.png]] 
 
  
 
 And then on the try: 
+
 ![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-11.png]] 
 
 There is a structure of the class that created earlier in the EntityFramework section needs to fill and post: 
 
 ![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-12.png]] 
+
 And hit "Execute" 
 
 ![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-13.png]] 
@@ -88,6 +92,7 @@ The result will be in the response, shows a successful submit (Post)
 Then we can test the first method "GetUsers" after we have a new record in the database 
 
 Click on the GET 
+
 ![[https://raw.githubusercontent.com/mhmd2015/JWTTokenMinimalApi/master/Images/b1-15.png]] 
 
  
